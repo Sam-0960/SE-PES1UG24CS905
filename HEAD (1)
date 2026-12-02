@@ -1,6 +1,0 @@
-0000000000000000000000000000000000000000 9606986c6c566eeafdcc363c295985cda73e62e0 Samarth Prabhu K <PES1UG24CS905@pesuonline.onmicrosoft.com> 1792046761 +0530	commit (initial): Lab 5: added original code and before reports
-9606986c6c566eeafdcc363c295985cda73e62e0 daf01c795c66385c2a4ad3e7fc0a7f1cfae9e912 Samarth Prabhu K <PES1UG24CS905@pesuonline.onmicrosoft.com> 1792046823 +0530	commit: Lab 5: fixed bandit issues
-daf01c795c66385c2a4ad3e7fc0a7f1cfae9e912 a7a056bd6c230756f7b3a63af1b6f12d2d40517e Samarth Prabhu K <PES1UG24CS905@pesuonline.onmicrosoft.com> 1792046862 +0530	commit: Lab 5: fixed pylint issues
-a7a056bd6c230756f7b3a63af1b6f12d2d40517e 562635a7e75ad7e9caf806ea8031b60bc9ea9c2b Samarth Prabhu K <PES1UG24CS905@pesuonline.onmicrosoft.com> 1792046902 +0530	commit: Lab 5: fixed flake8 issues
-562635a7e75ad7e9caf806ea8031b60bc9ea9c2b 2ceac4ab5bd4fd82d92cc59ee00374007e2a8f72 Samarth Prabhu K <PES1UG24CS905@pesuonline.onmicrosoft.com> 1792046952 +0530	commit: Lab 5: fixed wrong values in the output
-2ceac4ab5bd4fd82d92cc59ee00374007e2a8f72 e702b7406c82e56371bdbf0c4284cde167835d5d Samarth Prabhu K <PES1UG24CS905@pesuonline.onmicrosoft.com> 1792047008 +0530	commit: Lab 5: added after reports, issues and reflection
