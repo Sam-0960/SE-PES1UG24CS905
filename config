@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[user]
+	name = Samarth Prabhu K
+	email = PES1UG24CS905@pesuonline.onmicrosoft.com
